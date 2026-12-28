@@ -21,7 +21,7 @@ mod parser;
 #[cfg(feature = "sql")]
 mod sql_impl;
 
-use error::Error;
+pub use error::Error;
 use std::ops::{Add, Div, Mul, Sub};
 use std::{fmt, str};
 
